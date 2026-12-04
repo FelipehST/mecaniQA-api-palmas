@@ -324,9 +324,6 @@ Atualmente existe um teste de contexto básico (`ApiApplicationTests`) que verif
 
 ---
 
-## 👨‍💻 Autor
-
-**FelipehST** — Estudante UNEX  
 Disciplina: Desenvolvimento Web Orientado a Objetos
 
 ---
